@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!-- Герой секция -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Привет, я Sawa4ka</h1>
+            <p class="hero-subtitle">Я обыкновенный любитель в среде программировании, у меня есть много как и маленьких проектов так и большие проекты</p>
+            <div class="mt-4">
+                <a href="#portfolio" class="btn btn-primary">Смотреть проекты</a>
+                <a href="#contact" class="btn btn-outline">Связаться</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- О себе -->
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="section-title">О себе</h2>
+        <div class="grid grid-cols-3">
+            <div class="card">
+                <i class="fas fa-code fa-2x mb-3" style="color: var(--accent);"></i>
+                <h3>Разработка</h3>
+                <p>Я создаю проекты для разных вещей, как от телеграмм ботов так и до сайтов</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-server fa-2x mb-3" style="color: var(--accent);"></i>
+                <h3>Изучения</h3>
+                <p>Делаю я свои поекты только ради обучения, чтоб научиться новому и вспомнить о старом</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-rocket fa-2x mb-3" style="color: var(--accent);"></i>
+                <h3>Мое развитие</h3>
+                <p>Так за 3 года я сделал многое, и я создал этот сайт чтобы показать вам что я успел сделать.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Навыки -->
+<section id="skills" class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+        <h2 class="section-title">Изученное</h2>
+        <div class="grid grid-cols-3">
+            <div class="card">
+                <ul>
+                    <li>Python / Django</li>
+                    <li>Python / telegram bots</li>
+                    <li>Python в целом</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

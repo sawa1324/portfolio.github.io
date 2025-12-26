@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section" style="padding-top: 8rem;">
+    <div class="container">
+        <h1 class="section-title">Мои проекты</h1>
+        
+        <div class="grid grid-cols-3">
+            <!-- Пример проекта 1 -->
+            <div class="card">
+                <div class="mb-4" style="height: 200px; background: var(--gradient); border-radius: 8px;"></div>
+                <h3>gadalka</h3>
+                <p class="text-muted mb-3">На данный момент мой первый бот в тг, он сейчас не работает так как файлы утеряны.</p>
+                <div class="mb-3">
+                    <span class="tech-tag">python</span>
+                </div>
+                <div class="flex gap-2">
+                </div>
+            </div>
+
+            <!-- Пример проекта 2 -->
+            <div class="card">
+                <div class="mb-4" style="height: 200px; background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%); border-radius: 8px;"></div>
+                <h3>Мой доманий Эн</h3>
+                <p class="text-muted mb-3">Простейшая игра на питоне и библиотеке tkinter, к сожалению игра утеряна из за переустановки ОС.</p>
+                <div class="mb-3">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Tkinter</span>
+                </div>
+                <div class="flex gap-2">
+                </div>
+            </div>
+
+<style>
+    .tech-tag {
+        display: inline-block;
+        background: rgba(99, 102, 241, 0.1);
+        color: var(--accent);
+        padding: 0.25rem 0.75rem;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        margin-right: 0.5rem;
+        margin-bottom: 0.5rem;
+        border: 1px solid rgba(99, 102, 241, 0.3);
+    }
+    
+    .flex {
+        display: flex;
+    }
+    
+    .gap-2 {
+        gap: 1rem;
+    }
+</style>
+{% endblock %}

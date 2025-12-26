@@ -1,0 +1,133 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section" style="padding-top: 8rem;">
+    <div class="container">
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 3rem;">
+            <!-- Контактная информация -->
+            <div>
+                <h1 class="section-title" style="text-align: left;">Контакты</h1>
+                
+                <div class="card mb-3">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope fa-lg" style="color: var(--accent); margin-right: 1rem;"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>sawa_sawa1324@mail.ru</p>
+                            <p>hsavelij22@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="contact-item">
+                        <i class="fab fa-telegram fa-lg" style="color: var(--accent); margin-right: 1rem;"></i>
+                        <div>
+                            <h3>Telegram</h3>
+                            <p>@Sawa4ka</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 class="mb-3">Социальные сети</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github fa-2x"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin fa-2x"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-codepen fa-2x"></i>
+                            <span>CodePen</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Форма обратной связи -->
+            <div>
+                <div class="card">
+                    <h2 class="mb-4">Написать мне</h2>
+                    <form method="post">
+                        {% csrf_token %}
+                        <div class="form-group">
+                            <label for="name">Имя</label>
+                            <input type="text" id="name" name="name" required class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" name="message" rows="5" required class="form-control"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .contact-item {
+        display: flex;
+        align-items: center;
+    }
+    
+    .social-links {
+        display: grid;
+        gap: 1rem;
+    }
+    
+    .social-link {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        color: var(--text-primary);
+        text-decoration: none;
+        padding: 1rem;
+        border-radius: 8px;
+        transition: background 0.3s ease;
+    }
+    
+    .social-link:hover {
+        background: rgba(255, 255, 255, 0.05);
+    }
+    
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+    
+    .form-group label {
+        display: block;
+        margin-bottom: 0.5rem;
+        color: var(--text-secondary);
+        font-weight: 500;
+    }
+    
+    .form-control {
+        width: 100%;
+        padding: 0.875rem;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        color: var(--text-primary);
+        font-family: 'Inter', sans-serif;
+        transition: border 0.3s ease;
+    }
+    
+    .form-control:focus {
+        outline: none;
+        border-color: var(--accent);
+    }
+</style>
+{% endblock %}
